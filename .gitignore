@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+.licenses/
+Homework2/data/
+*.pt
